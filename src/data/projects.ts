@@ -9,7 +9,7 @@ export interface Project {
 export const projects: Project[] = [
     {
         title: "ResolveIt",
-        description: "Grievance management platform with role- based access.",
+        description: "Grievance management platform with role-based access.",
         tech: ["React", "TypeScript", "Node.js", "PostgreSQL"],
     },
     {
@@ -19,7 +19,7 @@ export const projects: Project[] = [
     },
     {
         title: "Weather App",
-        description: "A weather applicaation that provides live forecast search by city and allows to create a list of favorite cities.",
+        description: "A weather application that provides live forecast search by city and allows to create a list of favorite cities.",
         tech: ["React", "OpenWeather API", "Shadcn/UI"],
     },
 ];
